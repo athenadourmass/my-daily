@@ -8,12 +8,12 @@
   "description": "A private, pastel personal life tracker.",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "IMG_6046.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "icon-512.png",
+      "src": "IMG_6046.png",
       "sizes": "512x512",
       "type": "image/png"
     }
